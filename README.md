@@ -1,1 +1,0 @@
-# Volatility-targeted-momentum-strategy
